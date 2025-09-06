@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mi primera página web sencilla con HTML y CSS" />
+  <title>Mi Página Sencilla</title>
+  <link rel="diseñoheet" href="diseño.css" />
+</head>
+<body>
+  <header>
+    <figure class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="Logo de ejemplo" />
+      <figcaption>Logo de ejemplo</figcaption>
+    </figure>
+    <h1>Bienvenido a mi página</h1>
+    <p class="slogan"><em>Hecha por un principiante, con mucho cariño</em> <strong>😅</strong></p>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#articulo">Artículo</a></li>
+        <li><a href="#tabla">Tabla</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <hr />
+  </header>
+
+  <main id="inicio">
+    <aside>
+      <h2>Menú lateral</h2>
+      <ol>
+        <li>Acerca de</li>
+        <li>Proyectos</li>
+        <li>Contacto</li>
+      </ol>
+      <p><small>Tip: pasa el mouse por los enlaces del menú de arriba.</small></p>
+    </aside>
+
+    <section class="contenido">
+      <article id="articulo">
+        <h2>Artículo principal</h2>
+        <p>
+          Esta es una página simple para practicar etiquetas de HTML.
+          Aquí usamos <span class="resaltado">muchas etiquetas</span> como
+          <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
+          <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code> y <code>&lt;footer&gt;</code>.
+        </p>
+        <p>
+          También incluimos listas, una imagen, una tabla, un formulario y algo de
+          <strong>estilo en CSS</strong>. <br />
+          Sí, esto se ve un poco básico… ¡esa era la idea!
+        </p>
+      </article>
+
+      <section id="tabla">
+        <h3>Tabla de ejemplo</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Nombre</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Ana</td>
+              <td>Activo</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Bruno</td>
+              <td>Pendiente</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Carmen</td>
+              <td>Inactivo</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="contacto">
+        <h3>Formulario de contacto</h3>
+        <form>
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" />
+
+          <label for="correo">Correo:</label>
+          <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" />
+
+          <label for="tema">Tema:</label>
+          <select id="tema" name="tema">
+            <option value="">-- Selecciona --</option>
+            <option value="consulta">Consulta</option>
+            <option value="sugerencia">Sugerencia</option>
+            <option value="otro">Otro</option>
+          </select>
+
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi Página Sencilla. Todos los derechos reservados.</p>
+    <p>
+      Visita mi <a href="https://example.com" target="_blank" rel="noopener">sitio personal</a>.
+    </p>
+  </footer>
+</body>
+</html>
